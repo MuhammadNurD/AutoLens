@@ -1,8 +1,8 @@
-# Forecourt
+# AutoLens
 
 A car listing aggregator. One search across multiple car-sales sites, with normalised listings, duplicate matching, and price history. This repository is the foundation: a React app, an ASP.NET Core API, and PostgreSQL (Supabase in hosted environments).
 
-The working name is Forecourt. It can change.
+The working name is AutoLens. It can change.
 
 ## Layout
 
